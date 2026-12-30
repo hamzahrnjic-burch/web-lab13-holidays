@@ -21,7 +21,7 @@ class HolidayTest extends TestCase
             'count' => 1,
             'holidays' => [[
                 'date' => '2027-03-01',
-                'day' => 'utorak',
+                'day' => 'ponedjeljak',
                 'name' => 'Dan nezavisnosti',
                 'national' => false,
             ]],
